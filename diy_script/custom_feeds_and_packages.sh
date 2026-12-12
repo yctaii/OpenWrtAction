@@ -120,4 +120,9 @@ EOF
 
     echo "默认主题设置已生成！"
     #-------------------------------------------end设置默认主题------------------------------------------
+    git clone --filter=blob:none --sparse --depth=1 https://github.com/kenzok8/small.git /tmp/kenzok8-small
+         (cd /tmp/kenzok8-small && git sparse-checkout set honk luci-app-honk)
+         cp -r /tmp/kenzok8-small/honk ${path}honk
+         cp -r /tmp/kenzok8-small/luci-app-honk ${path}luci-app-honk
+         rm -rf /tmp/kenzok8-small
 }
