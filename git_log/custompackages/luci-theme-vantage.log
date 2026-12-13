@@ -1,9 +1,21 @@
 <details> <summary> <b>luci-theme-vantage new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/anothaDev/luci-theme-vantage/compare/b0f14f6703bf27a628d6a3f0dca8dffd6a9abab6...c9093191059664519b531d82f793abe28eb0b2b0)  
+#### [:mega: Full Changelog. ](https://github.com/anothaDev/luci-theme-vantage/compare/c9093191059664519b531d82f793abe28eb0b2b0...007392c1c06b6b935a06b29d387b0cbb92119609)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-c909319|anothaDev|Sat Dec 12 10:21:47 2026 +0100|1.3.5 batch: MLO NOHT radio width and frequency fix, poll reductions (#252)
+007392c|anothaDev|Sun Dec 13 10:34:56 2026 +0200|Release manifest for v1.3.7 (#269)
+70fffb8|anothaDev|Sun Dec 13 10:21:29 2026 +0200|Release 1.3.7: bump package versions and date changelog (#268)
+27dec85|Avi|Sun Dec 13 13:37:58 2026 +0530|Dashboard motion: native stepped animations instead of the 20 Hz script clock (#264)
+7e60c4e|Avi|Sun Dec 13 13:12:26 2026 +0530|Network path: the flow dots stand still while it is scrolled out of view (#263)
+3dfcc81|anothaDev|Sun Dec 13 09:41:25 2026 +0200|Normalize empty ubus tables and support Qualcomm IPQ60xx DSA counters (#265, #266) (#267)
+ba2b3bd|anothaDev|Sat Dec 12 20:08:36 2026 +0200|Release manifest for v1.3.6 (#262)
+021e0df|anothaDev|Sat Dec 12 19:56:04 2026 +0200|Release 1.3.6: bump package versions, date changelog and list Persian (#261)
+fe0dfe2|Mehdi Askari|Sat Dec 12 21:15:48 2026 +0330|i18n: add Persian (fa) translations (#215)
+e5bf28b|anothaDev|Sat Dec 12 19:31:43 2026 +0200|Resolve wide-channel spectrum blocks and ignore down radios on assoclist (#259) (#260)
+cdff4c4|anothaDev|Sat Dec 12 14:37:55 2026 +0200|README: add Release and CI badges and Discussions navigation link (#257)
+bef61a5|anothaDev|Sat Dec 12 12:24:45 2026 +0100|Release manifest for v1.3.5 (#255)
+a537144|anothaDev|Sat Dec 12 12:10:07 2026 +0100|Release 1.3.5: bump package versions and date changelog (#254)
+47a2b48|anothaDev|Sat Dec 12 11:58:50 2026 +0100|1.3.5 batch: incomplete-read presence, exact path scope, drawer/a11y, polling and publishing fixes (#253)
 </details>

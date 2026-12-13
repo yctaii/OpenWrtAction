@@ -1,0 +1,20 @@
+<details> <summary> <b>small new commit log :rocket: </b> </summary>
+
+#### [:mega: Full Changelog. ](https://github.com/kenzok8/small/compare/bdceca4c4e5319ab410acd0eb9a564809eb9a8b8...1812481bc8baa5a04a3fe967633946688bac3b33)  
+:heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
+
+SHA|Author|Date|Message
+-|-|-|-
+1812481b|action|Sun Dec 13 15:07:52 2026 +0800|🙈 v2ray-geodata: sync upstream
+b237a8a9|action|Sun Dec 13 15:07:52 2026 +0800|🙈 sing-box: update to 1.15.0_beta1
+fc76ed83|action|Sun Dec 13 15:07:52 2026 +0800|🙈 luci-app-homeproxy: sync upstream
+e61a78ac|action|Sun Dec 13 03:44:58 2026 +0800|💦 luci-app-ssr-plus: sync upstream
+320d25a1|action|Sat Dec 12 20:52:46 2026 +0800|🍭 luci-app-fchomo: sync upstream
+c6ad6ef6|action|Sat Dec 12 20:43:12 2026 +0800|🌿 nikki: update to 2026.12.12
+aa9d46af|action|Sat Dec 12 20:43:12 2026 +0800|🌿 mihomo: update to 1.19.35
+b68f18a5|action|Sat Dec 12 20:43:12 2026 +0800|🌿 luci-app-passwall2: sync upstream
+c4c03853|action|Sat Dec 12 20:43:12 2026 +0800|🌿 luci-app-passwall: sync upstream
+50b49c23|action|Sat Dec 12 20:43:12 2026 +0800|🌿 luci-app-nikki: update to 1.27.0
+5d456213|action|Sat Dec 12 20:43:12 2026 +0800|🌿 luci-app-homeproxy: sync upstream
+099b1a6a|action|Sat Dec 12 20:43:12 2026 +0800|🌿 luci-app-fchomo: sync upstream
+</details>
